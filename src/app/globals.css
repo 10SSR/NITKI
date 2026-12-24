@@ -21,6 +21,8 @@
 }
 
 :root {
+  --font-cormorant-garamond: "Cormorant Garamond", Georgia, serif;
+  --font-manrope: "Manrope", system-ui, -apple-system, sans-serif;
   --wine: #3B0A1E;
   --wine-deep: #260513;
   --ivory: #F7F1E8;
