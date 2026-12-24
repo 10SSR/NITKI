@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E6DAC6"/>
+      <stop offset="100%" stop-color="#D8C7AE"/>
+    </linearGradient>
+    <pattern id="j" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M36 0L72 36L36 72L0 36Z" fill="none" stroke="#B8934A" stroke-width="0.6" stroke-opacity="0.18"/>
+      <circle cx="36" cy="36" r="3" fill="none" stroke="#B8934A" stroke-width="0.5" stroke-opacity="0.16"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1200" fill="url(#g)"/>
+  <rect width="900" height="1200" fill="url(#j)"/>
+  <rect x="34" y="34" width="832" height="1132" fill="none" stroke="#B8934A" stroke-opacity="0.42" stroke-width="1"/>
+  <rect x="46" y="46" width="808" height="1108" fill="none" stroke="#B8934A" stroke-opacity="0.2" stroke-width="0.6"/>
+  <g transform="translate(450, 560)" fill="none" stroke="#3B0A1E" stroke-opacity="0.48" stroke-width="1.5">
+    <path d="M-42,-210 C-22,-175 22,-175 42,-210 L86,-195 L138,-70 L102,-56 L72,-128 L72,0 L118,220 C40,242 -40,242 -118,220 L-72,0 L-72,-128 L-102,-56 L-138,-70 L-86,-195 Z"/>
+    <path d="M-18,-182 L0,-112 L18,-182" stroke="#B8934A" stroke-opacity="0.82" stroke-width="1.3"/>
+    <line x1="0" y1="-112" x2="0" y2="228" stroke="#B8934A" stroke-opacity="0.32" stroke-dasharray="4 6"/>
+    <path d="M-96,195 C-35,212 35,212 96,195" stroke="#B8934A" stroke-opacity="0.58"/>
+  </g>
+  <text x="450" y="1052" text-anchor="middle" font-family="Georgia, serif" font-size="38" letter-spacing="3" fill="#3B0A1E">Kaveri Detail</text>
+  <text x="450" y="1092" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" letter-spacing="4" fill="#B8934A">PINTUCK SLEEVE STUDY</text>
+  <text x="450" y="1132" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" letter-spacing="3" fill="#3B0A1E" fill-opacity="0.58">PLACEHOLDER IMAGE · HOVER VIEW</text>
+</svg>

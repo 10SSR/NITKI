@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B0A1E"/>
+      <stop offset="100%" stop-color="#1F0410"/>
+    </linearGradient>
+    <pattern id="j" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M36 0L72 36L36 72L0 36Z" fill="none" stroke="#B8934A" stroke-width="0.6" stroke-opacity="0.18"/>
+      <circle cx="36" cy="36" r="3" fill="none" stroke="#B8934A" stroke-width="0.5" stroke-opacity="0.16"/>
+    </pattern>
+  </defs>
+  <rect width="1400" height="900" fill="url(#g)"/>
+  <rect width="1400" height="900" fill="url(#j)"/>
+  <rect x="34" y="34" width="1332" height="832" fill="none" stroke="#B8934A" stroke-opacity="0.42" stroke-width="1"/>
+  <rect x="46" y="46" width="1308" height="808" fill="none" stroke="#B8934A" stroke-opacity="0.2" stroke-width="0.6"/>
+  <g transform="translate(700, 410)" fill="none" stroke="#F7F1E8" stroke-opacity="0.48" stroke-width="1.5">
+    <path d="M-42,-210 C-22,-175 22,-175 42,-210 L86,-195 L138,-70 L102,-56 L72,-128 L72,0 L118,220 C40,242 -40,242 -118,220 L-72,0 L-72,-128 L-102,-56 L-138,-70 L-86,-195 Z"/>
+    <path d="M-18,-182 L0,-112 L18,-182" stroke="#B8934A" stroke-opacity="0.82" stroke-width="1.3"/>
+    <line x1="0" y1="-112" x2="0" y2="228" stroke="#B8934A" stroke-opacity="0.32" stroke-dasharray="4 6"/>
+    <path d="M-96,195 C-35,212 35,212 96,195" stroke="#B8934A" stroke-opacity="0.58"/>
+  </g>
+  <text x="700" y="752" text-anchor="middle" font-family="Georgia, serif" font-size="48" letter-spacing="3" fill="#F7F1E8">NITKI ATELIER</text>
+  <text x="700" y="792" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" letter-spacing="4" fill="#B8934A">EDITORIAL HERO PLACEHOLDER</text>
+  <text x="700" y="832" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" letter-spacing="3" fill="#F7F1E8" fill-opacity="0.58">REPLACE WITH HERO CAMPAIGN PHOTOGRAPH</text>
+</svg>

@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-wine: #3B0A1E;
+  --color-wine-deep: #260513;
+  --color-wine-soft: #5A1632;
+  --color-ivory: #F7F1E8;
+  --color-ivory-soft: #EFE7DA;
+  --color-gold: #B8934A;
+  --color-gold-bright: #D1AE63;
+  --color-gold-text: #7A5A1E;
+  --color-emerald: #0F4C3A;
+  --color-emerald-deep: #093326;
+  --color-ink: #151112;
+  --color-ink-muted: #554A48;
+  --color-border-hairline: #D7CBB8;
+  --color-error: #8F1D2C;
+
+  --font-serif: var(--font-cormorant-garamond), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-manrope), "Manrope", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --wine: #3B0A1E;
+  --wine-deep: #260513;
+  --ivory: #F7F1E8;
+  --surface-warm: #EFE7DA;
+  --gold: #B8934A;
+  --gold-text: #7A5A1E;
+  --emerald: #0F4C3A;
+  --ink: #151112;
+  --ink-muted: #554A48;
+  --border-hairline: #D7CBB8;
+  --error: #8F1D2C;
+}
+
+html {
+  background-color: var(--ivory);
+  color: var(--ink);
+  scroll-behavior: auto;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--ivory);
+  color: var(--ink);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Couture editorial typography utilities */
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+/* Subtle Mughal jaali pattern overlays */
+.jaali-overlay {
+  background-image: url("/patterns/jaali.svg");
+  background-size: 80px 80px;
+  background-repeat: repeat;
+}
+
+.jaali-subtle {
+  position: relative;
+}
+
+.jaali-subtle::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("/patterns/jaali.svg");
+  background-size: 84px 84px;
+  opacity: 0.055;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Accessible antique-gold focus ring */
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* Editorial hairline link underline */
+.editorial-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.editorial-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0.28);
+  transform-origin: left center;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.editorial-link:hover::after,
+.editorial-link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* Hide scrollbars cleanly on horizontal lookbook */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Print styles for GST invoice */
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
+
+/* Respect reduced motion globally */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
